@@ -1,6 +1,8 @@
-The bridge bundles the independently maintained [Tektronix AFG31252 adapter](https://github.com/baldengineer/tek-afg31252-arbdraw-adapter). Both AFG31252 profiles use the same backend. Advanced mode supports packed sample files and editor uploads at 16 or 128 Mpoints, depending on installed instrument memory.
+Bridge 0.1.8 includes Tektronix AFG31252 adapter 0.1.1. The first transfer after a reboot now accepts the AFG's power-on event and checks for additional errors.
 
-Download **`arbdraw-bridge-with-adapters-0.1.7.zip`**, extract it, and run
+In Basic mode over LAN on firmware 1.6.5, the adapter verifies every sample through 16,000 points. For larger records it verifies instrument acknowledgement and channel settings, and the result states that individual samples were not read back. Two consecutive 131,072-point transfers passed on the bench. USB communication remains under investigation in the [USB issue](https://github.com/baldengineer/tek-afg31252-arbdraw-adapter/issues/3).
+
+Download **`arbdraw-bridge-with-adapters-0.1.8.zip`**, extract it, and run
 `python install.py` with Python 3.11 or newer. This installs the bridge plus the
 OWON XDG3000 / Multicomp MP750290, Rigol DG1022, TekScope MSO2/MSO6, and Tektronix AFG31252
 adapters in the same Python environment. On Windows, run

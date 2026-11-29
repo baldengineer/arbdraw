@@ -23,7 +23,7 @@ from typing import Any, Callable, Protocol
 from urllib.parse import urlsplit
 
 API_VERSION = "1"
-BRIDGE_VERSION = "0.1.7"
+BRIDGE_VERSION = "0.1.8"
 MAX_REQUEST_BYTES = 64 * 1024 * 1024
 PACKED_SEND_PATH = "/api/v1/waveforms/send-packed"
 MAX_PACKED_POINTS = 128 * 1024 * 1024

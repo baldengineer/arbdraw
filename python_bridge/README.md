@@ -343,7 +343,7 @@ From the ArbDraw checkout, install the independent package in the bridge
 environment and restart the bridge to discover `tek-afg31252`:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pip install "git+https://github.com/baldengineer/tek-afg31252-arbdraw-adapter.git@b06b46471d10cc2ba24e0951b7df615949e51866"
+.\.venv\Scripts\python.exe -m pip install "git+https://github.com/baldengineer/tek-afg31252-arbdraw-adapter.git@0a7848d974d1b9b0c2e009557484730572b5704a"
 ```
 
 Both AFG31252 profiles use that backend. For depth limits, LAN and USB
